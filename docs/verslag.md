@@ -177,29 +177,32 @@ Een duidelijk, uitgebreid prototypevoorstel dat past bij de gestelde leerdoelen.
 
 Voor mijn prototype maak ik een interactieve portfoliowebsite met GSAP. Een portfolio is een goede manier om mijn werk en vaardigheden te presenteren. Ik kan tijdens het maken van de portfolio goed leren hoe ik GSAP kan gebruiken. Ik kies dan voor UI geïnspireerd op de uiterlijk van *Limbus Company* , *Elden ring* en andere media. De animaties moeten bij deze stijl passen, maar mogen de inhoud en het gebruiksgemak van de website niet in de weg zitten.
 
-Met dit prototype werk ik aan mijn drie leerdoelen. Eerst gebruik ik basisanimaties om onder andere de introductie en navigatie te laten bewegen. Ik oefen met het animeren van meerdere elementen, herhalende animaties en reacties op invoer van de gebruiker. Daarna voeg ik scrollanimaties toe, zodat minimaal twee onderdelen bewegen wanneer ze in beeld komen. Tot slot gebruik ik een GSAP-timeline om verschillende elementen in de introductie of bij de projecten achter elkaar of tegelijk te animeren. Zo oefen ik met de volgorde en timing van animaties en breng ik mijn leerdoelen samen in één website. Het prototype bestaat uit een introductie, navigatie, tijdlijn, vaardigheden, projecten en een contactsectie. Ik maak eerst een ontwerp voor desktop en mobiel. 
+Met dit prototype werk ik aan mijn drie leerdoelen. Eerst gebruik ik basisanimaties om onder andere de Hero en navigatie te laten bewegen. Ik oefen met het animeren van meerdere elementen, herhalende animaties en reacties op invoer van de gebruiker. Daarna voeg ik scrollanimaties toe, zodat minimaal twee onderdelen bewegen wanneer ze in beeld komen. Tot slot gebruik ik een GSAP-timeline om verschillende elementen in de Hero of bij de projecten achter elkaar of tegelijk te animeren. Zo oefen ik met de volgorde en timing van animaties en breng ik mijn leerdoelen samen in één website. Het prototype bestaat uit een Hero, navigatie, tijdlijn, vaardigheden, projecten en een contactsectie. Ik maak een ontwerp voor desktop. 
 
-### Mijn idee voor een portfoliowebsite
+**Hero/Introductie**
+Voor de hero wil ik dat er een arm vanaf de zijkant van het scherm tevoorschijn komt, met een display waarop willekeurige letters flitsen totdat mijn naam verschijnt. Ik wil dat deze animatie afspeelt wanneer de website wordt geopend of opnieuw wordt geladen. De animatie moet niet te lang duren. Verder blijft alles stil, behalve de letters, die af en toe knipperen.
 
-Ik kijk en speel graag verschillende soorten media. Het lijkt me leuk om die interesse terug te laten komen in mijn portfolio, zonder dat de website daardoor de aandacht afleidt van mijn werk. Daarom wil ik een portfolio maken met een mechanische uitstraling en animaties die passen bij die stijl.
+**Navigatie**
+Wanneer de gebruiker zijn muis boven aan de pagina zweeft komt de navigatie van boven het viewport in komen, met een soort mechanische klik. De animatie heeft een kleine overshoot en corrigeert daarna weer. De arm zelf is dan niet geanimeerd. Ik wil de arm en de navbar als één element behandelen om het voor mezelf gemakkelijk te houden, omdat de arm toch niet veel van zichzelf laat zien.
 
-#### Visuele stijl
+**Tijdlijn**
+Voor de tijdlijn wil ik dat de pagina horizontaal scrollt in plaats van verticaal. Terwijl de gebruiker scrollt, beweegt die door de tijdlijn. Op bepaalde punten verschijnt er een zijtak met de datum, wat ik heb gedaan of aan het doen ben, en wat extra informatie. Wanneer de zijtak weer uit beeld verdwijnt, krimpt hij en verdwijnt hij. als de gebruiker over de titel van de tak beweegt vergroot het en laat het meer informatie zien.
 
-Voor de vormgeving wil ik me laten inspireren door Project Moon, en specifiek door de interface van *Limbus Company*. Ik wil een mechanisch uiterlijk combineren met strakke, stevige animaties. Zo krijgt de website een herkenbare stijl die aansluit bij mijn inspiratiebron.
+**Vaardigheden**
+Ik wil voor de vaardigheden ze laten zien met een scrolltrigger dat de carousel verder draait de meer naarbeneden je scrollt. De gebruiker kan ook zelf er doorheen scrollen en één van de vaardigheden selecteren om wat meer informatie te krijgen.
 
-#### Onderdelen van de website
+**projecten**
+Voor de projecten wil ik kaarten gebruiken die de gebruiker kan oppakken en verplaatsen. Wanneer de gebruiker een kaart loslaat, brengt een arm de kaart weer terug naar de oorspronkelijke plek.
 
-- **Introductie:** Wanneer iemand de website opent, verschijnt er een mechanische arm met een scherm in het midden of aan de zijkant. Op het scherm veranderen willekeurige letters totdat mijn naam verschijnt. Ik wil geen foto van mezelf toevoegen, zodat het niet op zijn plaats uitziet.
+**Contact**
+Het contactgedeelte wil ik simpel houden. In de footer wil ik mijn e-mailadres en andere contactinformatie zetten. Deze informatie wil ik een effect geven wanneer de gebruiker er met de muis overheen beweegt.
 
-- **Navigatie:** De navigatiebalk moet niet statisch zijn. Ik wil dat de navbar van boven of de zijkant van het scherm komt met een robotische beweging. Dit wil ik activeren met een knopje of door de gebruiker met zijn muis over een bepaald veld te zweven.
+#### mobiel
+Voor mobiel kan ik minder animaties gebruiken, omdat ideeën zoals horizontaal scrollen daar minder goed werken. De hero houd ik statisch, met mijn naam en introductietekst. De navigatie wordt één knopje waarmee de menuopties verschijnen en weer verdwijnen.
 
-- **Tijdlijn:** Verderop wil ik een tijdlijn opnemen die bezoekers horizontaal kunnen scrollen om de volledige tijdlijn te bekijken. hier wil ik mijn ervaringen over school en het werk dat ik doe of heb gedaan. 
+De tijdlijn wordt een verticale lijn met vaste punten. Bij ieder punt staan een titel en een korte tekst. Voor mijn vaardigheden gebruik ik kleine kaarten waarop mijn skills staan. De gebruiker kan op een kaart tikken om deze uit te klappen en meer informatie te lezen.
 
-- **Vaardigheden:** Ik wil mijn vaardigheden willen laten zien met een herhalende animatie. Deze animatie is een carrousel die ik kan wijzigen zodat ik later terwijl ik meer skills leer ik het kan uitbreiden.
-
-- **Projecten:** Mijn projecten wil ik presenteren als kaarten die door een mechanische arm worden vastgehouden. Wanneer een bezoeker een kaart verplaatst, beweegt de arm mee en houdt die de kaart op de nieuwe plek vast.
-
-- **Contact en afsluiting:** Onderaan de website wil ik een herhalende animatie gebruiken om de pagina af te sluiten. Ook wil ik daar een interactieve contactsectie of contactpagina aanbieden.
+Voor de projecten gebruik ik statische kaarten waarop de gebruiker kan tikken om meer over een project te bekijken. Mijn contactgegevens staan in een statische footer onderaan de pagina. Daar zet ik mijn e-mailadres en andere manieren waarop mensen contact met mij kunnen opnemen.
 
 ### Planning
 
@@ -255,5 +258,3 @@ Leerdoelen behaald? Wat heb je geleerd? Wat zou je een volgende keer anders doen
 [^10]: [annnimate.com](https://annnimate.com/compare/gsap-vs-anime-js). "Comparison between Anime.js and GSAP", geraadpleegd op 30 september 2026. Een vergelijking van GSAP en Anime.js.
 
 [^11]: [Why GSAP](https://gsap.com/blog/why-gsap/). "FAQ for GSAP". Veelgestelde vragen over GSAP, zoals de bestandsgrootte en animaties.
-
-##
