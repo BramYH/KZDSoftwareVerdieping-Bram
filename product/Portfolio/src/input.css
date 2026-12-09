@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+
+  --text-hero: 8.3cqw;
+    --text-description: 1.1vw;
+    --width-image: 75vh;
+}

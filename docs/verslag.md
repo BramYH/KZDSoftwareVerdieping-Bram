@@ -225,6 +225,24 @@ Voor de projecten gebruik ik statische kaarten waarop de gebruiker kan tikken om
  
 Houd een logboek bij van de tijd die je besteedt aan het maken van je prototype. Noteer hierin ook de stappen die je hebt gezet om je leerdoelen te behalen.
 
+Woensdag 11 November tot en met vrijdag 20 november in verband met de bufferweek en deep dive heb ik niet er aan gewerkt.
+
+donderdag 26 November en ik verder bezig geweest bmet mijn design waar ik de achtergronden af heb gemaakt.
+
+Vrijdag 27 November:
+Ik ben aan het denken om alle secties van mijn pagina apart te houden maar dat wordt lastig met scroll triggers. het zou het makkelijker kunnen maken om elke secttie een betere erv aring kunnen geven en kan ik beter met de achtergronden werken om het een mobiel design te geven. en dus kan ik ook voor elke pagina een custom navbar geven zoday het past bij het thema of stuk media en niet van de ervaring afhaalt.
+
+ik heb dan vandaag meer van de UI gemaakt waaronder de skills, tijdlijn en projecten.
+
+Maandag 30 November: 
+Ik heb de achtergronden voor mijn portfolio en ik ga voor elke gedeelte. en ik wil hiervoor vite gebruiken om mijn project te creëeren en het lokaal te laten hosten.
+
+woensdag 2 december:
+ben verder bezig gegaan met de design en heb de project gestart met de files en installatie met vite.
+
+donderdag 3 december:
+
+
 ## Prototype
 
 Leg uit wat je prototype is en hoe je dit hebt gemaakt. Voeg ook een link naar je video van je prototype.

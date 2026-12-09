@@ -1,0 +1,17 @@
+@font-face {
+  font-family: 'Dotted';
+  src: url('./assets/Fonts/Bitcount_Single/static/BitcountSingle-Regular.ttf') format('truetype');
+  font-display: swap;
+}
+
+body {
+  background-image: url("../src/assets/backgrounds/heroBg.svg");
+}
+
+@theme {
+  --font-dotted: 'Dotted';
+}
+
+.font-dotted {
+  font-family: 'Dotted', monospace;
+}

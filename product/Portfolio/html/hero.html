@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" class="bg-neutral-950">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Hero</title>
+        <link rel="stylesheet" href="../src/hero.css" />
+        <script type="module" src="../src/hero.js"></script>
+        <link rel="stylesheet" href="../public/style.css" />
+    </head>
+    <div id="blackout" class="fixed inset-0 z-200 bg-black"></div>
+    <body class="min-h-screen m-0 bg-cover bg-center bg-no-repeat">
+        <nav class="absolute top-4 left-1/2 -translate-x-1/2 z-100 w-fit" id="navbar">
+            <img src="../src/assets/UI/Hero/navbar.svg" alt="navbar" class="absolute inset-0 w-nav object-fill -top-6/10 pl-7" />
+            <div class="relative flex items-center gap-4 px-12 py-6">
+                <img src="../src/assets/UI/Hero/homeBtn.svg" alt="home" />
+                <img src="../src/assets/UI/Hero/timelineBtn.svg" alt="timeline" />
+                <img src="../src/assets/UI/Hero/skillsBtn.svg" alt="skills" />
+                <img src="../src/assets/UI/Hero/projectsBtn.svg" alt="projects" />
+            </div>
+        </nav>
+        <section>
+            <div>
+                <div class="title">
+    <div class="@container absolute -left-1/2 w-screen">
+        <img src="../src/assets/UI/Hero/BigArmAndScreen.svg" alt="BigArmAndScreen" id="BigArmAndScreen" class="block w-full" />
+
+        <div class="absolute top-35/100 left-60/100 w-1/2 text-hero font-dotted leading-none">
+            <p id="nameTitleOne" class="text-yellow-400 drop-shadow-xl drop-shadow-yellow-400 translate-x-1/6 z-100"></p>
+            <p id="nameTitleTwo" class="text-yellow-400 drop-shadow-xl drop-shadow-yellow-400 z-100"></p>
+        </div>
+    </div>
+</div>
+                <div class="discription">
+                    <img src="../src/assets/UI/Hero/twoSmallAndScreen.svg" alt="twoSmallAndScreen" id="twoSmallAndScreen" class="w-2/3 absolute top-7/11 -left-5/28" />
+                    <p id="discriptionText" class="opacity-0 absolute top-69/100 left-2/16 w-31/90 text-description font-mono text-yellow-400 drop-shadow-lg drop-shadow-yellow-400">
+                        Software development student with a passion for art and games, using code to bring creative ideas to life. I enjoy learning from and with others, about both familiar and new
+                        subjects. This portfolio is my creative outlet, and a place to show what I've built so far.
+                    </p>
+                </div>
+            </div>
+            <div>
+                <img src="../src/assets/UI/Hero/twoArmsBigPicture.svg" alt="twoArmsBigPicture" id="twoArmsBigPicture" class="absolute -top-34/100 right-0 2xl:right-1/12 w-image" />
+            </div>
+        </section>
+    </body>
+</html>
