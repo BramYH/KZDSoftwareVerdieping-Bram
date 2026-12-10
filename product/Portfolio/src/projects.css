@@ -1,8 +1,26 @@
 body {
   min-height: 100vh;
   margin: 0;
+  overflow: hidden;
   background-image: url("./assets/backgrounds/projectBg.svg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+
+#emptyCard {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 285px;
+  height: auto;
+  margin-left: -142.5px;
+  margin-top: -200px;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+}
+
+#emptyCard:active {
+  cursor: grabbing;
 }

@@ -240,7 +240,11 @@ Ik heb de achtergronden voor mijn portfolio en ik ga voor elke gedeelte. en ik w
 woensdag 2 december:
 ben verder bezig gegaan met de design en heb de project gestart met de files en installatie met vite.
 
-donderdag 3 december:
+donderdag 3 december: was ik verder bezig geweest met de hero
+
+woensdag 9 december: was ik bezig met de hero en heb ik wat van de bugs weg gewerkt, tailwind toegevoegd en de desktop versie van de hero af.
+
+Donderdag 10 december: Was ik bezig met de skills pagina en heb ik die af.
 
 
 ## Prototype

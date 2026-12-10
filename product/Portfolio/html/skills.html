@@ -1,13 +1,44 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Skills</title>
-        <link rel="stylesheet" href="../src/skills.css">
-    <script src="../src/skills.js"></script>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="en" class="bg-neutral-950">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Skills</title>
+        <link rel="stylesheet" href="../src/skills.css" />
+        <script type="module" src="../src/script.js"></script>
+        <link rel="stylesheet" href="../public/style.css" />
+    </head>
+    <body class="bg-neutral-900 text-white min-h-screen flex flex-col items-center justify-center gap-8">
+        <div id="blackout" class="fixed inset-0 z-200 bg-black"></div>
+        <nav class="w-full flex justify-center">
+            <div class="absolute top-4 z-100" id="skillnav">
+                <img src="../src/assets/UI/Skills/navbar.svg" alt="navbar" class="" />
+                <div class="absolute flex items-center gap-4 top-0 left-5">
+                    <a href="./hero.html"><img src="../src/assets/UI/Skills/homeBtn.svg" alt="home" /></a>
+                    <a href="./timeline.html"><img src="../src/assets/UI/Skills/timeLine.svg" alt="timeline" /></a>
+                    <a href="./skills.html"><img src="../src/assets/UI/Skills/skillsBtn.svg" alt="skills" /></a>
+                    <a href="./projects.html"><img src="../src/assets/UI/Skills/projectsBtn.svg" alt="projects" /></a>
+                </div>
+            </div>
+        </nav>
+        <div id="skillContent" class="w-full h-full flex flex-col items-center">
+            <div id="carousel" class="relative flex items-center justify-center w-full h-80 md:h-112 mt-30">
+                <img class="card absolute w-36 sm:w-48 md:w-64 lg:w-100 cursor-pointer select-none" src="../src/assets/UI/Skills/skillCardReact.svg" alt="React" />
+                <img class="card absolute w-36 sm:w-48 md:w-64 lg:w-100 cursor-pointer select-none" src="../src/assets/UI/Skills/skillCardHTML.svg" alt="HTML" />
+                <img class="card absolute w-36 sm:w-48 md:w-64 lg:w-100 cursor-pointer select-none" src="../src/assets/UI/Skills/skillCardCSS.svg" alt="CSS" />
+                <img class="card absolute w-36 sm:w-48 md:w-64 lg:w-100 cursor-pointer select-none" src="../src/assets/UI/Skills/skillCardJS.svg" alt="JavaScript" />
+                <img class="card absolute w-36 sm:w-48 md:w-64 lg:w-100 cursor-pointer select-none" src="../src/assets/UI/Skills/skillCardTailwind.svg" alt="Tailwind" />
+                <img class="card absolute w-36 sm:w-48 md:w-64 lg:w-100 cursor-pointer select-none" src="../src/assets/UI/Skills/skillCardGSAP.svg" alt="GSAP" />
+                <img class="card absolute w-36 sm:w-48 md:w-64 lg:w-100 cursor-pointer select-none" src="../src/assets/UI/Skills/skillCardFigma.svg" alt="Figma" />
+            </div>
+
+            <div class="flex gap-4 mt-10">
+                <button id="prev" aria-label="Previous skill" class="px-6 py-2 bg-cyan-300 text-black cursor-pointer">
+                    Previous
+                </button>
+                <button id="next" aria-label="Next skill" class="px-6 py-2 bg-cyan-300 text-black cursor-pointer">Next</button>
+            </div>
+        </div>
+    </body>
 </html>
